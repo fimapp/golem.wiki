@@ -1,0 +1,1 @@
+do I have to turn off my anti virus software to rum golem?
